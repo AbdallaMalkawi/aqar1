@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "539436688080",
+    "project_id": "aqar-ba8a1",
+    "storage_bucket": "aqar-ba8a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539436688080:android:efde1879b7cb843a4434d5",
+        "android_client_info": {
+          "package_name": "com.example.aqar1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzFbEIecVtnbf1cmDhqYBjml9q5nKeAMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
